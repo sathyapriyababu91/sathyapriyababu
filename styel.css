@@ -1,0 +1,95 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+h1{font-weight: 700;}
+h3{color: #800000;}
+h4{font-weight: 600;}
+
+.navbar{
+  position: fixed;
+  top: 0;
+  width: 150%;
+  
+}
+
+.navbar-brand{
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 10px;
+    color: #ca802a;
+}
+.nav-link{
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding-right: 2rem;
+    color:  #ca802a;
+}
+.navbar-nav.m-lg-auto {
+	padding-bottom: 1rem;
+    padding-left: 2rem;
+    text-align: right;
+}
+.nav-link:hover{
+    border-bottom: 1px solid #18a837;
+}
+.btn-primary{
+    background-color: #800000;
+    border: #800000;
+    padding: 1rem 3rem;
+}
+.btn-primary:hover{
+    background-color: #f9f2f2;
+    color: #800000;
+   
+}
+.about-img{
+    border: 3px solid #917e74;
+   
+}
+.progress-bar{
+    background-color:  #ca802a;
+    color: #f9f2f2;
+}
+#services, #pricing{
+    background-color: #f9f2f2;
+}
+.card{
+    background-color: #f9f2f2;
+    margin: 0 0.5em;
+    border: 1px solid;
+}
+.card:hover{
+    background-color: #26bcd6;
+    color: #f9f2f2;
+}
+.services-container{
+    display: flex;
+    gap: 20px;
+}
+.services-card{
+    height: 100%;
+    border-radius: 10px;
+
+}
+.soical-icons{
+  margin: 0 10px;
+}
+.footer-links{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.footer-links li{
+    display: inline-block;
+    margin: 0 12px;
+}
+.footer-links a{
+    color: #0d6efd;
+    text-decoration: none;
+}
+.footer-links a:hover{
+    text-decoration: underline;
+}
+
